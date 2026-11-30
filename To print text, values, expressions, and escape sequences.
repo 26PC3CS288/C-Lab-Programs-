@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    printf("PRAGATI\n");
+    printf("%d\n", 10);
+    printf("%f\n", 9.90);
+    printf("%c\n", 'A');
+    printf("%d %d %c\n", 10, 9, 'P');
+    printf("Number is: %d\n", 70);
+    printf("A+B*C+D\n");
+    printf("%d\n", 2+3+5);
+    printf("PRAGATI \b\b\b UNIVERSITY");
+
+    return 0;
+}
