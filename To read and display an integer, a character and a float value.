@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main()
+{
+    int x;
+    char a;
+    float b;
+
+    printf("Enter x, a and b values: ");
+    scanf("%d %c %f", &x, &a, &b);
+
+    printf("x value is: %d\n", x);
+    printf("a value is: %c\n", a);
+    printf("b value is: %f\n", b);
+
+    return 0;
+}
