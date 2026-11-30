@@ -1,0 +1,46 @@
+#include <stdio.h>
+
+int main()
+{
+    int i, n, choice;
+
+    printf("Enter n value: ");
+    scanf("%d", &n);
+
+    printf("1. For loop\n");
+    printf("2. While loop\n");
+    printf("3. Do-while loop\n");
+    printf("Enter your choice: ");
+    scanf("%d", &choice);
+
+    switch (choice)
+    {
+        case 1:
+            for (i = 1; i <= n; i++)
+                printf("%d ", i);
+            break;
+
+        case 2:
+            i = 1;
+            while (i <= n)
+            {
+                printf("%d ", i);
+                i++;
+            }
+            break;
+
+        case 3:
+            i = 1;
+            do
+            {
+                printf("%d ", i);
+                i++;
+            } while (i <= n);
+            break;
+
+        default:
+            printf("Invalid choice");
+    }
+
+    return 0;
+}
