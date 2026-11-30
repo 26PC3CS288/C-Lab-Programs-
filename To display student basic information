@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("Name: Preethi\n");
+    printf("Roll number: 23\n");
+    printf("Branch: CSE\n");
+    printf("Section: E\n");
+    printf("Year: 1st\n");
+    printf("College name: Pragati University\n");
+
+    return 0;
+}
