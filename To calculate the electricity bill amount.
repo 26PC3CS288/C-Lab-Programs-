@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main()
+{
+    int units;
+    float amount;
+
+    printf("Enter number of units: ");
+    scanf("%d", &units);
+
+    if (units >= 0 && units <= 30)
+        amount = units * 1.90;
+    else if (units <= 75)
+        amount = units * 3.00;
+    else if (units <= 125)
+        amount = units * 4.50;
+    else if (units <= 225)
+        amount = units * 6.00;
+    else if (units <= 400)
+        amount = units * 8.75;
+    else if (units > 400)
+        amount = units * 9.75;
+    else
+        amount = 0;
+
+    printf("Electricity bill amount is: %.2f", amount);
+
+    return 0;
+}
